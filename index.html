@@ -1,21 +1,42 @@
+
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Welcome</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title> </title>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:#0b1020;color:#eef2ff;font:16px/1.6 system-ui,sans-serif}
-main{max-width:680px;padding:clamp(28px,6vw,56px);border:1px solid #29334e;border-radius:22px;background:#121a2e;box-shadow:0 24px 80px #0006}
-h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 16px}p{color:#c3cce0}
-.notice{margin-top:28px;padding:14px 16px;border-left:3px solid #8295ff;background:#1b2743;border-radius:8px;font-size:.9rem;color:#d7def2}
-</style></head>
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+  background: #000;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+img {
+  display: block;
+  max-width: 100%;
+  max-height: 100vh;
+  object-fit: contain;
+}
+</style>
+</head>
 <body>
-<main style="margin:0;padding:0;text-align:center;">
-<img src="https://lens.usercontent.google.com/image?vsrid=CNCC0bSXttG9MxACGAEiJGI2OGFlMzU1LWE2NjItNGU5YS1hMmVhLTk1N2U4MmUwOTBjODKBASICZW4oC0JzCi5sZmUtZHVtbXk6MDA1ZjIzYWMtN2MyOC00MGMxLWEzMDItZDUyNmExZGI2ZjViEkEKPy9ibnMvZW4vYm9yZy9lbi9ibnMvbGVucy1mcm9udGVuZC1hcGkvcHJvZC5sZW5zLWZyb250ZW5kLWFwaS8yMloECgJlbjjCoOTMwa2YAw&gsessionid=2QJl_2uO0sYtYE-_eR1cVYBAKReFrOd-vAJtrdjHwj9wEbPHP04YQA" style="width:100%;height:auto;display:block;" alt="">
-</main>
-</main>
+<img src="YOUR_IMAGE_LINK" alt="">
 <script>
-const API_BASE = "https://ok.5dawg9742.workers.dev/";
-fetch(API_BASE + "/visit", {method:"POST",headers:{"Content-Type":"application/json"},
-body:JSON.stringify({page:location.pathname}),keepalive:true}).catch(()=>{});
-</script></body></html>
+const API_BASE = "https://ok.5dawg9742.workers.dev";
+fetch(API_BASE + "/visit", {
+  method: "POST",
+  headers: {"Content-Type": "application/json"},
+  body: JSON.stringify({page: location.pathname}),
+  keepalive: true
+}).catch(() => {});
+</script>
+</body>
+</html>
